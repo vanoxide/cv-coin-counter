@@ -1,6 +1,6 @@
 # 04 · Egyptian Coin Counter & Sorter
 
-[← all projects](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 Counts the Egyptian coins scattered in **one photo**, tells the denominations apart, and adds up the
 total in EGP. A printed 40 mm ArUco marker in the frame provides the real-world scale **and** removes
@@ -58,7 +58,9 @@ every coin are known.
 ## How to run
 
 ```bash
-cd 04-coin-counter
+git clone https://github.com/vanoxide/cv-coin-counter
+cd cv-coin-counter
+pip install -r requirements.txt
 python evaluate.py                          # benchmark + regenerates docs/ and results/
 python coins.py --make-marker marker.png    # print it so the black square is exactly 40 mm wide
 python coins.py --image my_coins.jpg        # photo of coins with the marker in view
